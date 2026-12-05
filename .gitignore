@@ -1,0 +1,10 @@
+out/
+*.class
+
+.env
+.env.*
+*.properties
+*.secret
+*.credentials
+
+*.log
